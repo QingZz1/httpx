@@ -6,7 +6,7 @@ from ._config import Limits, Proxy, Timeout, SSLContext
 from ._content import ByteStream
 from ._exceptions import (
     CloseError,
-    ConnectError,
+    ConnectTimeout,
     ConnectTimeout,
     CookieConflict,
     DecodingError,
